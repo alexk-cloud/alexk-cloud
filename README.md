@@ -1,19 +1,15 @@
 ## Hello, I'm Alex Ko! 
-I'm a second year Computer Science student at University of the Pacific with a passion for creating practical, real-world solutions that help people live their daily lives.
-Most of my experience is in C++ & Python, with a strong foundation in object-oriented programming, but I'm highly adaptable and willing to learn new things to create the best solutions I can.
-But just because I like making practical solutions doesn't mean that I don't like making projects for fun! Game development is another one of my interests, and is something I want to
-explore at some point down the line.
+I am a recent graduate from University of the Pacific, and my main interest is using technology to help people by making processes easier or automating them entirely. I also enjoy doing data analysis to find patterns or trends in datasets. One of my favorite projects is my System Report Tool, which reports a computer system's information, results of an internet ping test, and the most memory-hungry processes at the time. Another project of mine that I enjoyed working on is Multilyrical, my CS senior project webapp designed to bridge the language gap between songs and listeners by allowing them to instantly translate lyrics into 180+ languages. Along with Multilyrical, I also recently worked on a machine learning/data analysis project on heart disease patients, analyzing the main factors in having heart disease, and a computer simulation project aiming to optimize a learning center's efficiency.
 
 ## Skills
 - C++
-- Java
 - Python
-
-## What I'm Currently Learning
-I'm currently learning about machine learning, human interface design, and programming languages at UOP. In my free time, I am practicing Python by working on personal projects, such as my IT System Report Tool.
+- SQL
+- HTML/CSS
+- JavaScript
 
 ## What I'm Looking to Work On
-Right now, I'm looking to work on more Python projects that involve AI and/or Machine Learning, either for making tools for people to use, or data analysis.
+I'm looking to work on more Python projects that involve AI and/or Machine Learning, either for making tools for people to use, or data analysis.
 
 ## What I'm Open To
 I'm open to collaborating on any new projects that involve hands-on learning and experience.
@@ -21,4 +17,4 @@ I'm open to collaborating on any new projects that involve hands-on learning and
 ## How to Reach Me
 - **LinkedIn:** https://www.linkedin.com/in/alex-ko-b23788387/
 - **Handshake:** https://app.joinhandshake.com/profiles/alex_ko
-- **Email:** msg.alexko@gmail.com OR a_ko9@u.pacific.edu
+- **Email:** msg.alexko@gmail.com
